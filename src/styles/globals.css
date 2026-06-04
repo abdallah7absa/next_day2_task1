@@ -1,0 +1,158 @@
+/* Catppuccin Mocha Colors */
+:root {
+  --ctp-rosewater: #f5e0dc;
+  --ctp-flamingo: #f2cdcd;
+  --ctp-pink: #f5c2e7;
+  --ctp-mauve: #cba6f7;
+  --ctp-red: #f38ba8;
+  --ctp-maroon: #eba0ac;
+  --ctp-peach: #fab387;
+  --ctp-yellow: #f9e2af;
+  --ctp-green: #a6e3a1;
+  --ctp-teal: #94e2d5;
+  --ctp-sky: #89dceb;
+  --ctp-sapphire: #74c7ec;
+  --ctp-blue: #89b4fa;
+  --ctp-lavender: #b4befe;
+  --ctp-text: #cdd6f4;
+  --ctp-subtext1: #bac2de;
+  --ctp-subtext0: #a6adc8;
+  --ctp-overlay2: #9399b2;
+  --ctp-overlay1: #7f849c;
+  --ctp-overlay0: #6c7086;
+  --ctp-surface2: #585b70;
+  --ctp-surface1: #45475a;
+  --ctp-surface0: #313244;
+  --ctp-base: #1e1e2e;
+  --ctp-mantle: #181825;
+  --ctp-crust: #11111b;
+}
+
+body {
+  background-color: var(--ctp-base);
+  color: var(--ctp-text);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Bootstrap Overrides for Catppuccin */
+.navbar {
+  background-color: var(--ctp-mantle) !important;
+  border-bottom: 1px solid var(--ctp-surface0);
+}
+
+.navbar-brand, .nav-link {
+  color: var(--ctp-text) !important;
+}
+
+.navbar-toggler {
+  color: var(--ctp-text) !important;
+  border: 1px solid var(--ctp-surface2) !important;
+  background-color: var(--ctp-surface1) !important;
+}
+
+.navbar-toggler-icon {
+  filter: invert(1) brightness(1.5); /* Increase visibility */
+}
+
+.nav-link.active {
+  color: var(--ctp-mauve) !important;
+  font-weight: bold;
+}
+
+.nav-link:hover {
+  color: var(--ctp-lavender) !important;
+}
+
+.card {
+  background-color: var(--ctp-surface0) !important;
+  border: 1px solid var(--ctp-surface1) !important;
+  color: var(--ctp-text) !important;
+  transition: transform 0.2s ease-in-out, border-color 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: var(--ctp-mauve) !important;
+}
+
+.card-title {
+  color: var(--ctp-mauve) !important;
+}
+
+.text-muted {
+  color: var(--ctp-subtext0) !important;
+}
+
+.btn-primary {
+  background-color: var(--ctp-mauve) !important;
+  border-color: var(--ctp-mauve) !important;
+  color: var(--ctp-base) !important;
+  font-weight: 600;
+}
+
+.btn-primary:hover {
+  background-color: var(--ctp-pink) !important;
+  border-color: var(--ctp-pink) !important;
+}
+
+.btn-outline-secondary {
+  color: var(--ctp-text) !important;
+  border-color: var(--ctp-surface2) !important;
+}
+
+.btn-outline-secondary:hover {
+  background-color: var(--ctp-surface2) !important;
+  color: var(--ctp-text) !important;
+}
+
+.bg-light {
+  background-color: var(--ctp-mantle) !important;
+}
+
+.bg-dark {
+  background-color: var(--ctp-crust) !important;
+}
+
+footer {
+  background-color: var(--ctp-crust) !important;
+  border-top: 1px solid var(--ctp-surface0);
+}
+
+.text-primary {
+  color: var(--ctp-mauve) !important;
+}
+
+.badge.bg-primary {
+  background-color: var(--ctp-blue) !important;
+  color: var(--ctp-base) !important;
+}
+
+.badge.bg-secondary {
+  background-color: var(--ctp-surface2) !important;
+  color: var(--ctp-text) !important;
+}
+
+.breadcrumb-item a {
+  color: var(--ctp-sky) !important;
+  text-decoration: none;
+}
+
+.breadcrumb-item.active {
+  color: var(--ctp-subtext0) !important;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--ctp-text);
+}
+
+.display-4, .display-2 {
+  color: var(--ctp-text);
+}
+
+.text-danger {
+  color: var(--ctp-red) !important;
+}
+
+.text-warning {
+  color: var(--ctp-yellow) !important;
+}
